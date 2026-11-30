@@ -1,5 +1,7 @@
 # E11: The Bigram Model as a Neural Network
 
+Watch: https://youtu.be/hu7fX6l58Mw
+
 Playlist: https://www.youtube.com/playlist?list=PLNEAUFhep8gE
 
 ## Setup
