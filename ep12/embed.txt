@@ -1,0 +1,5 @@
+V, d: 27 2
+table shape: (27, 2)
+index of t: 20
+emb(t): [-0.824, -0.424]
+same by lookup: [-0.824, -0.424]

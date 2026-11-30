@@ -48,14 +48,15 @@ python peek.py
 | E09 | Learning from Mistakes: Slopes and Gradient Descent | [`ep09/`](ep09/) | [Watch](https://youtu.be/WbsoLi2C2t4) |
 | E10 | Backpropagation, Step by Step | [`ep10/`](ep10/) | [Watch](https://youtu.be/tqPqWpftLpU) |
 | E11 | The Bigram Model as a Neural Network | [`ep11/`](ep11/) | [Watch](https://youtu.be/hu7fX6l58Mw) |
-| E12 | Embeddings: Giving Each Character a Meaning Made of Numbers | coming soon |
-| E13 | Looking Back: Using Earlier Characters (Averaging) | coming soon |
-| E14 | Self-Attention: Queries, Keys and Values | coming soon |
-| E15 | The Transformer Block: Many Heads, Thinking, Shortcuts | coming soon |
-| E16 | Assembling Tiny GPT | coming soon |
-| E17 | Training on Egyptian Proverbs | coming soon |
-| E18 | Sampling: Temperature, Top-k, Careful vs Creative | coming soon |
-| E19 | A Simple Chat App: Talk to Your Own AI | coming soon |
+| E12 | Embeddings: Giving Each Character a Meaning Made of Numbers | [`ep12/`](ep12/) | scheduled |
+| E13 | Looking at More Than One Character: Context, Batches and a Tiny MLP | coming soon |
+| E14 | Looking Back: Using Earlier Characters (Averaging) | coming soon |
+| E15 | Self-Attention: Queries, Keys and Values | coming soon |
+| E16 | The Transformer Block: Many Heads, Thinking, Shortcuts | coming soon |
+| E17 | Assembling Tiny GPT | coming soon |
+| E18 | Training on Egyptian Proverbs | coming soon |
+| E19 | Sampling: Temperature, Top-k, Careful vs Creative | coming soon |
+| E20 | A Simple Chat App: Talk to Your Own AI | coming soon |
 
 ## License
 
