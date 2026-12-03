@@ -1,0 +1,14 @@
+block size: 3
+train letters: 706
+train windows: 703
+
+context  next
+'the'   ' '
+'he '   'm'
+'e m'   'o'
+' mo'   'n'
+'mon'   'k'
+'onk'   'e'
+
+after only t, the usual next letter is h
+after 'not', the next is a space, 8 times

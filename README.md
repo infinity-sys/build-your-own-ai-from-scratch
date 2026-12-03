@@ -49,7 +49,7 @@ python peek.py
 | E10 | Backpropagation, Step by Step | [`ep10/`](ep10/) | [Watch](https://youtu.be/tqPqWpftLpU) |
 | E11 | The Bigram Model as a Neural Network | [`ep11/`](ep11/) | [Watch](https://youtu.be/hu7fX6l58Mw) |
 | E12 | Embeddings: Giving Each Character a Meaning Made of Numbers | [`ep12/`](ep12/) | [Watch](https://youtu.be/QSHnuw8HRmM) |
-| E13 | Looking at More Than One Character: Context, Batches and a Tiny MLP | coming soon |
+| E13 | Looking at More Than One Character: Context, Batches and a Tiny MLP | [`ep13/`](ep13/) | scheduled |
 | E14 | Looking Back: Using Earlier Characters (Averaging) | coming soon |
 | E15 | Self-Attention: Queries, Keys and Values | coming soon |
 | E16 | The Transformer Block: Many Heads, Thinking, Shortcuts | coming soon |

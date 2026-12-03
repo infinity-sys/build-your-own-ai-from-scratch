@@ -1,0 +1,10 @@
+all windows: 703
+batch size: 4
+Xb shape: (4, 3)
+Yb shape: (4,)
+
+context  next
+' ha'   'n'
+'abi'   't'
+'fis'   'h'
+'u w'   'a'
