@@ -1,5 +1,7 @@
 # E12: Embeddings: Giving Each Character a Meaning Made of Numbers
 
+Watch: https://youtu.be/QSHnuw8HRmM
+
 Playlist: https://www.youtube.com/playlist?list=PLNEAUFhep8gE
 
 ## Setup
