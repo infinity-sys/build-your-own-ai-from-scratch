@@ -1,0 +1,11 @@
+weights (row t = how much each letter counts):
+   1.00 0.00 0.00 0.00
+   0.50 0.50 0.00 0.00
+   0.33 0.33 0.33 0.00
+   0.25 0.25 0.25 0.25
+averages:
+   1.00 2.00
+   2.00 3.00
+   3.00 2.00
+   2.50 3.00
+same as the loop: True

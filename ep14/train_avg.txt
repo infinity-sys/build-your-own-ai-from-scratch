@@ -1,0 +1,10 @@
+last letter only
+  step 0 loss 6.26
+  step 50 loss 2.35
+  step 100 loss 2.19
+  step 200 loss 2.17
+with the average
+  step 0 loss 7.27
+  step 50 loss 2.26
+  step 100 loss 2.16
+  step 200 loss 2.05

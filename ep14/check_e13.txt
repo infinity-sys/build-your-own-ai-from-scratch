@@ -1,0 +1,4 @@
+step 0 loss 17.27
+step 50 loss 3.77
+step 100 loss 2.65
+step 200 loss 1.63

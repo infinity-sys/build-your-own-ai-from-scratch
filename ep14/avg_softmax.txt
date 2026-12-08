@@ -1,0 +1,11 @@
+scores before softmax:
+     0.0  -inf  -inf  -inf
+     0.0   0.0  -inf  -inf
+     0.0   0.0   0.0  -inf
+     0.0   0.0   0.0   0.0
+weights after softmax:
+   1.00 0.00 0.00 0.00
+   0.50 0.50 0.00 0.00
+   0.33 0.33 0.33 0.00
+   0.25 0.25 0.25 0.25
+same as the matrix: True
