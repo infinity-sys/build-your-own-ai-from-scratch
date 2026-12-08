@@ -1,5 +1,7 @@
 # E13: Looking at More Than One Character: Context, Batches and a Tiny MLP
 
+Watch: https://youtu.be/Fs_ZOxLnewA
+
 Playlist: https://www.youtube.com/playlist?list=PLNEAUFhep8gE
 
 ## Setup
