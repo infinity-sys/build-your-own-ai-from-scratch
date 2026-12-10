@@ -1,0 +1,11 @@
+scores (question times label):
+   -0.11  -inf  -inf  -inf
+   -0.04  0.46  -inf  -inf
+    0.88  2.65  4.42  -inf
+   -0.67 -1.17  0.88 -2.37
+weights after softmax:
+   1.00 0.00 0.00 0.00
+   0.38 0.62 0.00 0.00
+   0.02 0.14 0.83 0.00
+   0.15 0.09 0.73 0.03
+output for the space: [4.09, 0.85]
