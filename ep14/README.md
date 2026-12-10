@@ -1,5 +1,7 @@
 # E14: Looking Back: Using Earlier Characters (Averaging)
 
+Watch: https://youtu.be/feBlM0cNy2c
+
 Playlist: https://www.youtube.com/playlist?list=PLNEAUFhep8gE
 
 ## Setup
