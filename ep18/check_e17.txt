@@ -1,0 +1,12 @@
+d = 16 -> 7,515 parameters
+  step    0 loss 3.46
+  step  100 loss 2.33
+  step  500 loss 1.71
+  step 1000 loss 1.16
+  after: the eby to the eyebrow / everyens oweloutnveriky l tais 
+d = 32 -> 27,291 parameters
+  step    0 loss 3.49
+  step  100 loss 2.15
+  step  500 loss 1.01
+  step 1000 loss 0.62
+  after: the key to relief / whoever plants thorns wide / a borro

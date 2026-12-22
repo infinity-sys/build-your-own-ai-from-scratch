@@ -1,0 +1,8 @@
+TinyGPT: 27,291 params | train 706 | val 79 chars
+  step    0 | train 3.55 | val 3.56
+  step  100 | train 1.90 | val 2.18
+  step  200 | train 1.43 | val 2.30
+  step  400 | train 0.82 | val 2.88
+  step  600 | train 0.66 | val 3.38
+  step  800 | train 0.60 | val 3.62
+Saved proverbs_gpt.pt in 4.8s (CPU)
