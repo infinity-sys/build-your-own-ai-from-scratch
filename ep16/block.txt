@@ -1,0 +1,7 @@
+one head:    (1, 8, 4)
+four heads:  (1, 8, 16)
+block in:    (1, 8, 16)
+block out:   (1, 8, 16)
+before layer norm: mean 1.72 spread 3.91
+after layer norm:  mean 0.00 spread 1.03
+numbers to learn in one block: 3232

@@ -1,0 +1,8 @@
+without positions:
+  n in not: -0.33  1.02  0.52 -0.85
+  n in ton: -0.33  1.02  0.52 -0.85
+  same? True
+with positions:
+  n in not:  0.84  0.78  0.20 -1.02
+  n in ton: -1.31  0.64  1.86 -0.09
+  same? False

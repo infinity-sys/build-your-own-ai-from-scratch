@@ -1,0 +1,10 @@
+one head (2091 numbers to learn)
+  step 0 loss 3.39
+  step 100 loss 2.23
+  step 500 loss 1.87
+  step 1000 loss 1.73
+transformer block (4283 numbers to learn)
+  step 0 loss 3.41
+  step 100 loss 2.36
+  step 500 loss 1.83
+  step 1000 loss 1.30

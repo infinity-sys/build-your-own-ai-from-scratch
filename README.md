@@ -52,7 +52,7 @@ python peek.py
 | E13 | Looking at More Than One Character: Context, Batches and a Tiny MLP | [`ep13/`](ep13/) | [Watch](https://youtu.be/Fs_ZOxLnewA) |
 | E14 | Looking Back: Using Earlier Characters (Averaging) | [`ep14/`](ep14/) | [Watch](https://youtu.be/feBlM0cNy2c) |
 | E15 | Self-Attention: Queries, Keys and Values | [`ep15/`](ep15/) | scheduled |
-| E16 | The Transformer Block: Many Heads, Thinking, Shortcuts | coming soon |
+| E16 | The Transformer Block: Many Heads, Thinking, Shortcuts | [`ep16/`](ep16/) | scheduled |
 | E17 | Assembling Tiny GPT | coming soon |
 | E18 | Training on Egyptian Proverbs | coming soon |
 | E19 | Sampling: Temperature, Top-k, Careful vs Creative | coming soon |
