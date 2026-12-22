@@ -1,0 +1,7 @@
+TinyGPT (n_layer=2, d=16): 7515 parameters
+before: the u ynokdhhbanoimrhieryudnns phsuh / ckhxahzuov hcw / lr'dzhmyhorh
+  step    0 loss 3.46
+  step  100 loss 2.33
+  step  500 loss 1.70
+  step 1000 loss 1.12
+after:  the eye cant gceded is growalks the stand the cant's thand the k

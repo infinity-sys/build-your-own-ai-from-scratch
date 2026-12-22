@@ -53,7 +53,7 @@ python peek.py
 | E14 | Looking Back: Using Earlier Characters (Averaging) | [`ep14/`](ep14/) | [Watch](https://youtu.be/feBlM0cNy2c) |
 | E15 | Self-Attention: Queries, Keys and Values | [`ep15/`](ep15/) | [Watch](https://youtu.be/deX7mJm9rsA) |
 | E16 | The Transformer Block: Many Heads, Thinking, Shortcuts | [`ep16/`](ep16/) | scheduled |
-| E17 | Assembling Tiny GPT | coming soon |
+| E17 | Assembling Tiny GPT | [`ep17/`](ep17/) | scheduled |
 | E18 | Training on Egyptian Proverbs | coming soon |
 | E19 | Sampling: Temperature, Top-k, Careful vs Creative | coming soon |
 | E20 | A Simple Chat App: Talk to Your Own AI | coming soon |

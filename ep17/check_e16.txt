@@ -1,0 +1,10 @@
+n_head = 4 (4283 numbers to learn)
+  step 0 loss 3.41
+  step 100 loss 2.36
+  step 500 loss 1.83
+  step 1000 loss 1.30
+n_head = 1 (4283 numbers to learn)
+  step 0 loss 3.41
+  step 100 loss 2.37
+  step 500 loss 1.79
+  step 1000 loss 1.37

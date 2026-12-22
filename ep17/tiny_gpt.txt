@@ -1,0 +1,11 @@
+idx in:       (2, 8)
+tok + pos:    (2, 8, 16)
+after blocks: (2, 8, 16)
+logits out:   (2, 8, 27)
+
+  tok (27 x 16)      432
+  pos (8 x 16)       128
+  blocks (x2)       6464
+  ln (final)          32
+  out (16 to 27)     459
+  TOTAL             7515
