@@ -1,5 +1,7 @@
 # E15: Self-Attention: Queries, Keys and Values
 
+Watch: https://youtu.be/deX7mJm9rsA
+
 Playlist: https://www.youtube.com/playlist?list=PLNEAUFhep8gE
 
 ## Setup
