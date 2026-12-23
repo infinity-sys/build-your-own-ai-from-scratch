@@ -1,5 +1,7 @@
 # Episode 17 — Assembling Tiny GPT
 
+Watch: https://youtu.be/olcmyKbAwXM
+
 Code for Episode 17 of **Build Your Own AI from Scratch** by Infinity Systems: stacking transformer blocks into `class TinyGPT(nn.Module)`, tracing every tensor shape in a forward pass, counting every parameter by part, writing `generate()`, and training a 2-block Tiny GPT on our Egyptian proverbs.
 
 ## Run the scripts
