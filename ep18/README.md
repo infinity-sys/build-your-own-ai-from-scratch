@@ -1,5 +1,7 @@
 # Episode 18 — Training on Egyptian Proverbs
 
+Watch: https://youtu.be/LCL928UPxTk
+
 Code for Episode 18 of **Build Your Own AI from Scratch** by Infinity Systems: checking the E17 exercise (`d = 16` vs `d = 32`), splitting `proverbs.txt` into 90% train / 10% validation, measuring honest loss with `estimate_loss()`, upgrading from manual SGD to `torch.optim.AdamW` with `torch.manual_seed(18)`, spotting overfitting on a small dataset, and saving/loading checkpoints with `torch.save(model.state_dict(), ...)`.
 
 ## Run the scripts

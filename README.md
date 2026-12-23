@@ -54,7 +54,7 @@ python peek.py
 | E15 | Self-Attention: Queries, Keys and Values | [`ep15/`](ep15/) | [Watch](https://youtu.be/deX7mJm9rsA) |
 | E16 | The Transformer Block: Many Heads, Thinking, Shortcuts | [`ep16/`](ep16/) | [Watch](https://youtu.be/kUC6etgN7es) |
 | E17 | Assembling Tiny GPT | [`ep17/`](ep17/) | [Watch](https://youtu.be/olcmyKbAwXM) |
-| E18 | Training on Egyptian Proverbs | [`ep18/`](ep18/) | scheduled |
+| E18 | Training on Egyptian Proverbs | [`ep18/`](ep18/) | [Watch](https://youtu.be/LCL928UPxTk) |
 | E19 | Sampling: Temperature, Top-k, Careful vs Creative | coming soon |
 | E20 | A Simple Chat App: Talk to Your Own AI | coming soon |
 
