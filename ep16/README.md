@@ -1,5 +1,7 @@
 # E16: The Transformer Block: Many Heads, Thinking, Shortcuts
 
+Watch: https://youtu.be/kUC6etgN7es
+
 Playlist: https://www.youtube.com/playlist?list=PLNEAUFhep8gE
 
 ## Setup
