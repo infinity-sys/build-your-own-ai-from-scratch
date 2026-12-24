@@ -1,0 +1,16 @@
+Greedy: always pick the most likely letter (60 new letters)
+  [ / ] ->  / a penny saved is good for a dark day / whoever walks the cat's
+  [ / the ] ->  / the eyebrow / little the eyebrow / little the eyebrow / little the eye
+  [ / patience] ->  / patience is the forehead the eyebrow / little the eyebrow / little the e
+
+Sampling with temperature = 0.8, stopping at the end of the proverb:
+  what is wide
+  what is writene on the forehead the eyebrow
+  the eyenoone who fears the foreaved is good for a darkcey to relief
+
+Five proverbs: start newline, T = 0.3, top_k = 3, stop at newline
+  1: a good for a dark day
+  2: a penny saved is good for a dark day
+  3: a penny saved is good for a dark day
+  4: the ons will not pick grapes
+  5: a penny saved is good for a dark day

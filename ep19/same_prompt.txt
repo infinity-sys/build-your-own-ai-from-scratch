@@ -1,0 +1,17 @@
+After 'the h', the 5 most likely next letters:
+  'o'   logit   7.33   probability 0.499
+  'e'   logit   6.68   probability 0.260
+  'a'   logit   6.54   probability 0.227
+  '\n'  logit   3.23   probability 0.008
+  'i'   logit   2.44   probability 0.004
+  sum of all 27 probabilities: 1.000
+
+Three runs from 'patience ', each with a different seed:
+  run 1: patience is the key in hip / xperienced not keep yo
+  run 2: patience is the key will not noned is good for a 
+  run 3: patience is the haand that fi / the road will not p
+
+Same three runs with torch.manual_seed(19) before each run:
+  run 1: patience is the key in his mother's eyes is a gaz
+  run 2: patience is the key in his mother's eyes is a gaz
+  run 3: patience is the key in his mother's eyes is a gaz

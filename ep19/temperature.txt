@@ -1,0 +1,26 @@
+Next letter after 'the h' at different temperatures:
+  letter |  T=0.5 |  T=1.0 |  T=1.5
+  'o'    |  0.676 |  0.499 |  0.416
+  'e'    |  0.183 |  0.260 |  0.270
+  'a'    |  0.140 |  0.227 |  0.247
+  '\n'   |  0.000 |  0.008 |  0.027
+
+temperature = 0.3
+  the house is narrow but the heart is wide / a good for a dark day / 
+  the house is narrow but the heart is wien il neeed is narrow but
+  the forehead the eyebrow / little the eye will not pick grapes / the
+
+temperature = 0.7
+  the house is narrow but the heart is wide / a good for a dark day / 
+  the house is narrow but will not give is the eyestieny in his mo
+  the forehead the eyebrow / little thorns will not give it up / the h
+
+temperature = 1.0
+  the house is narrep yarm / ask the eyebrow / little the cat's taiend
+  the good for a dark dack to in hfear's eyes is good word eow be 
+  the foreheand thorns word opens closed doors / every knot has sou 
+
+temperature = 1.5
+  the house is narrep yarm / annot eat has his mopears / every knot ha
+  the good feou gres / every knot heart / e / efwhat is wien / a goes back
+  the foreheand thorns for hah / w litoul nots the monker / the ceos t

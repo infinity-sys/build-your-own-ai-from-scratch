@@ -1,0 +1,21 @@
+d = 32: 27,291 params
+  step    0 | train 3.55 | val 3.56
+  step  100 | train 1.90 | val 2.18
+  step  200 | train 1.43 | val 2.30
+  step  400 | train 0.82 | val 2.88
+  step  600 | train 0.66 | val 3.38
+  step  800 | train 0.60 | val 3.62
+d = 16: 7,515 params
+  step    0 | train 3.46 | val 3.44
+  step  100 | train 2.30 | val 2.41
+  step  200 | train 2.02 | val 2.29
+  step  400 | train 1.55 | val 2.18
+  step  600 | train 1.24 | val 2.57
+  step  800 | train 1.09 | val 2.76
+
+step    0 | d=32: 3.55/3.56 | d=16: 3.46/3.44
+step  100 | d=32: 1.90/2.18 | d=16: 2.30/2.41
+step  200 | d=32: 1.43/2.30 | d=16: 2.02/2.29
+step  400 | d=32: 0.82/2.88 | d=16: 1.55/2.18
+step  600 | d=32: 0.66/3.38 | d=16: 1.24/2.57
+step  800 | d=32: 0.60/3.62 | d=16: 1.09/2.76

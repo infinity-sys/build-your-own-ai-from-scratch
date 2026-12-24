@@ -1,0 +1,30 @@
+After 'the h', torch.topk(logits, 3) keeps:
+  'o'   logit   7.33
+  'e'   logit   6.68
+  'a'   logit   6.54
+Masked the other 24 letters with -inf: probability 0
+  'o'   probability 0.506
+  'e'   probability 0.263
+  'a'   probability 0.230
+  'p'   probability 0.000
+  's'   probability 0.000
+
+Rare picks (model chance < 5%), 300 runs x 60 letters:
+  top_k = None: 7.77 rare letters per 60
+  top_k = 5   : 4.94 rare letters per 60
+  top_k = 3   : 3.15 rare letters per 60
+
+temperature = 1.5, top_k = None
+  the house is narrep yarm / annot eat has his mopears / every knot ha
+  the good feou gres / every knot heart / e / efwhat is wien / a goes back
+  the foreheand thorns for hah / w litoul nots the monker / the ceos t
+
+temperature = 1.5, top_k = 5
+  the house is narrep yarm / annot goes be kisse is narrow buthe cat
+  the foreheand the forehehealis tail f / whe erope cuts the eroad w
+  the foreheand thorns for hah / w litwe by little goen ow deenood f
+
+temperature = 1.5, top_k = 3
+  the house is narrep yarm / anpever / the forn oow dark day / whoever w
+  the forehead the cat's taience is the cat's tail plittle goes be
+  the forehead the cat fish / patie / ennd in need is good fopens clos

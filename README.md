@@ -55,7 +55,7 @@ python peek.py
 | E16 | The Transformer Block: Many Heads, Thinking, Shortcuts | [`ep16/`](ep16/) | [Watch](https://youtu.be/kUC6etgN7es) |
 | E17 | Assembling Tiny GPT | [`ep17/`](ep17/) | [Watch](https://youtu.be/olcmyKbAwXM) |
 | E18 | Training on Egyptian Proverbs | [`ep18/`](ep18/) | [Watch](https://youtu.be/LCL928UPxTk) |
-| E19 | Sampling: Temperature, Top-k, Careful vs Creative | coming soon |
+| E19 | Sampling: Temperature, Top-k, Careful vs Creative | [`ep19/`](ep19/) | scheduled |
 | E20 | A Simple Chat App: Talk to Your Own AI | coming soon |
 
 ## License
