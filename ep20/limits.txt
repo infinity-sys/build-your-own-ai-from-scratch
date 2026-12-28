@@ -1,0 +1,17 @@
+parameters:        27,291
+vocabulary:        27 characters: "\n 'abcdefghiklmnoprstuvwxyz"
+training text:     785 characters, 20 proverbs
+context window:    the last 8 characters
+
+General questions (the model can only continue text like a proverb):
+  You: what is the capital of france
+  Bot: what is the capital of francel not pick grapes
+  You: hello how are you
+  Bot: hello how are you warm
+  You: tell me a story
+  Bot: tell me a story knot has someone who fears the eyebrow
+
+Same start 'patience', three seeds, temperature = 0.5, top_k = 3:
+  seed 19: patience is the key to relief
+  seed 20: patience is the key to relief
+  seed 21: patience is the forehead the eye will not pick grapes

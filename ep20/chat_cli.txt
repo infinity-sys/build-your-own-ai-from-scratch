@@ -1,0 +1,16 @@
+Proverb GPT chat. Type the start of a proverb, or 'quit' to exit.
+Settings: temperature = 0.5, top_k = 3. Change them with  temp 0.8  or  topk 5
+You: a penny
+Bot: a penny saved is good for a dark day
+You: the house
+Bot: the house is narrow but the heart is wide
+You: patience
+Bot: patience is the forehead the eyebrow
+You: Hello!
+Bot: Unknown characters: ['!']
+You: temp 1.0
+Bot: temperature set to 1.0
+You: whoever
+Bot: whoever has a habit will not pick grapes
+You: quit
+Bot: goodbye!

@@ -1,0 +1,10 @@
+A modern chat model is trained on conversations with roles:
+User: What is the capital of France?
+Assistant:
+
+user typed: '  Patience '
+prompt:     '\npatience'
+reply:      patience is the key to relief
+
+question:   'what is the capital of france?'
+characters our model never saw: ['?']

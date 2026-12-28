@@ -56,7 +56,7 @@ python peek.py
 | E17 | Assembling Tiny GPT | [`ep17/`](ep17/) | [Watch](https://youtu.be/olcmyKbAwXM) |
 | E18 | Training on Egyptian Proverbs | [`ep18/`](ep18/) | [Watch](https://youtu.be/LCL928UPxTk) |
 | E19 | Sampling: Temperature, Top-k, Careful vs Creative | [`ep19/`](ep19/) | [Watch](https://youtu.be/3_5SSg3flDc) |
-| E20 | A Simple Chat App: Talk to Your Own AI | coming soon |
+| E20 | A Simple Chat App: Talk to Your Own AI | [`ep20/`](ep20/) | scheduled |
 
 ## License
 
