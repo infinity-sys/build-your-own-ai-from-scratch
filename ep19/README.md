@@ -1,5 +1,7 @@
 # Episode 19 — Sampling: Temperature, Top-k, Careful vs Creative
 
+Watch: https://youtu.be/3_5SSg3flDc
+
 Code for Episode 19 of **Build Your Own AI from Scratch** by Infinity Systems: checking the E18 exercise (`d = 32` vs `d = 16`), seeing why the same prompt gives different answers (logits, softmax and `torch.multinomial` as a wheel of fortune), using temperature as a boldness dial (`logits / temperature`), adding top-k filtering (`torch.topk` + `masked_fill(-inf)`), and looking at greedy decoding, repetition, and stopping at the newline that ends each proverb.
 
 ## Run the scripts
